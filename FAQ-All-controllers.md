@@ -7,7 +7,7 @@ Holding L+R -> Connect to USB
 ## Best practise:
 Use the individual installer for your corresponding controller, instead of the "Upgrade Tool" (at this point it is buggy and sometime bricks controllers -> See Rescue Flash)
 
-## Web folders for Firmware/Manaul downloads (and older releases)
+## Web folders for Firmware/Manuals downloads (and older releases)
 * Controllers: https://download.8bitdo.com/Firmware/Controller/
 * GBros Adapter: https://download.8bitdo.com/Firmware/Adapter/
 * N30 Arcade Stick: https://download.8bitdo.com/Firmware/Joystick/
