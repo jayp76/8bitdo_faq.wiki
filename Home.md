@@ -13,3 +13,5 @@ Feel free to add information or corrections. This is work in progress. I might a
 
 [Controller Variants and differences](https://github.com/jayp76/8bitdo_faq/wiki/Similar-looking-controller-models-but-with-slight-differences.)
 
+[Oddities](https://github.com/jayp76/8bitdo_faq/wiki/Oddities)
+
