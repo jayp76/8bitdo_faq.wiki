@@ -7,6 +7,9 @@ Holding L+R -> Connect to USB
 ## Best practise:
 Use the individual installer for your corresponding controller, instead of the "Upgrade Tool" (at this point it is buggy and sometime bricks controllers -> See Rescue Flash)
 
+## Delete Bluetooth Pairing and re-pair
+Press and hold the SELECT/Pair button 2 to 3 seconds, LED will rapidly blink
+
 ## Web folders for Firmware/Manuals downloads (and older releases)
 * Controllers: https://download.8bitdo.com/Firmware/Controller/
 * GBros Adapter: https://download.8bitdo.com/Firmware/Adapter/
