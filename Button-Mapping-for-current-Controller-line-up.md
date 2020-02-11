@@ -1,14 +1,14 @@
 ## Nintendo Switch Mode
 * START + Y
-* Select + DPAD Down = Home Button
-* Select + DPAD UP = ZL + ZR Buttons
+* Select + DPAD Down = Home Button (for controllers without STAR and HOME buttons)
+* Select + DPAD UP = ZL + ZR Buttons (for controllers without STAR and HOME buttons)
 
 ## Android Mode (D-Input Mode on some controllers like the SN30 Pro +)
 START + B
 
 ## Windows Mode
 * START + X
-* Select + DPAD Down = Home Button
+* Select + DPAD Down = Home Button (for controllers without STAR and HOME buttons)
 
 ## MacOS Mode
 START + A
@@ -16,8 +16,8 @@ START + A
 ## Keyboard Mode (e.g. for 8bitdo Zero2 controller)
 START + R
 
-## Turbo functions
-Lite Controller: Hold the button you would like to set turb and the press the **STAR** button (not Start)
+## Turbo functions (for controllers with STAR button)
+Hold the button you would like to set turb and the press the **STAR** button (not Start)
 
 ## DIY Mod kits
 * Select + DPAD UP = Dpad as DPad
