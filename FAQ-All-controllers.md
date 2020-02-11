@@ -5,7 +5,7 @@ L+R+START -> Connect to USB
 Holding L+R -> Connect to USB
 
 ## Best practise:
-Use the individual installer for your corresponding controller, instead of the "Upgrade Tool" (it is buggy and sometime bricks controllers -> See Rescue Flash)
+Use the individual installer for your corresponding controller, instead of the "Upgrade Tool" (at this point it is buggy and sometime bricks controllers -> See Rescue Flash)
 
 ## Web folders for Firmware/Manaul downloads (and older releases)
 * Controllers: https://download.8bitdo.com/Firmware/Controller/
