@@ -1,4 +1,4 @@
-## Nintendo Switch Mode (On Swiitch Console please turn on 'Pro Controller Wired Communication')
+## Nintendo Switch Mode (On Switch Console please turn on 'Pro Controller Wired Communication')
 * START + Y
 * Select + DPAD Down = Home Button (for controllers without STAR and HOME buttons)
 * Select + DPAD UP = ZL + ZR Buttons (for controllers without STAR and HOME buttons)
