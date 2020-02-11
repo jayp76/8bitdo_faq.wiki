@@ -11,7 +11,7 @@
 * SN30/SF30 Pro legacy
 * SN30/SF30 Pro G and SN (different look)
 * SN30/SF30 Pro USB (non BT, just USB cable connection)(no motion controlls)
-* except the USB varian, all have same FW version
+* except the USB variant, all have same FW version
 
 ## SN30/SF30 Variants
 * SN30/SF30 legacy (probably smaller FW rom)
@@ -22,13 +22,13 @@
 
 ## N30/F30
 * SN30/SF30 legacy (probably smaller FW rom)
-* SN30/SF30 2.4ghz (plus Menu button)
-* SN30/SF30 NS (plus Menu button)
+* SN30/SF30 2.4ghz (additional Menu button)
+* SN30/SF30 NS (additional Menu button)
 
 ## M30 
 * M30 Bluetooth
 * M30 2.4Ghz (Genesis dongle)
-* M30 2.4Ghz (USB dongle)
+* M30 2.4Ghz (USB dongle, Switch support)
 
 ## Zero and Zero 2
 * Zero (not upgradeble via FW)
