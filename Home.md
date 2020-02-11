@@ -3,13 +3,13 @@ Welcome to the 8bitdo_faq Wiki!
 I tried to consolidate useful information about the 8bitdo controllers that is spread inside the many existing manuals and some knowledge that might be lost. For e.g. the Legacy Firmwares, or the Retro Receivers acting like the USB Adapters on PC.
 Feel free to add information or corrections. This is work in progress. I might add screenshots of usefull button mapping if needed in the future. 
 
-[Button Mapping for current Controller line up](https://github.com/jayp76/8bitdo_faq/wiki/Button-Mapping-for-current-Controller-line-up)
-
 [FAQ All controllers](https://github.com/jayp76/8bitdo_faq/wiki/FAQ-All-controllers)
 
 [FAQ Legacy Controllers](https://github.com/jayp76/8bitdo_faq/wiki/FAQ-Legacy-Controllers)
 
 [FAQ Retro Receivers](https://github.com/jayp76/8bitdo_faq/wiki/Retro-Receivers)
+
+[Button Mapping for current Controller line up](https://github.com/jayp76/8bitdo_faq/wiki/Button-Mapping-for-current-Controller-line-up)
 
 [Controller Variants and differences](https://github.com/jayp76/8bitdo_faq/wiki/Similar-looking-controller-models-but-with-slight-differences.)
 
