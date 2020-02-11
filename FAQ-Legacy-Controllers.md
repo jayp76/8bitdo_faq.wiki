@@ -11,8 +11,6 @@ Until today (Feb.2020), these are the cotrollers that are regarded as "Legacy" b
 * N30/F30 (latest legacy FW 3.00)
 * SN30/SF30 (latest legacy FW 3.00)
 
-* The Pro 2.00 relase and non Pro 3.00 release is only one file. Older releases have for each system an individual Firmware file for Retron 5, PS3 and Wii.
-
 ## Controller Power ON
 * For N30/F30 and SN30/SF30 devices it is the START Button.
 * For Pro devices it is the POWER button. Further down i will only refer to START.
