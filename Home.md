@@ -11,3 +11,5 @@ Feel free to add information or corrections. This is work in progress. I might a
 
 [FAQ Retro Receivers](https://github.com/jayp76/8bitdo_faq/wiki/Retro-Receivers)
 
+[Controller Variants and differences](https://github.com/jayp76/8bitdo_faq/wiki/Similar-looking-controller-models-but-with-slight-differences.)
+
