@@ -14,7 +14,7 @@ Press and hold the SELECT/Pair button 2 to 3 seconds, LED will rapidly blink
 May not be usable on different consoles/systems. For e.g. the MiSTer project.
 
 ## Force Power off / factory reset
-To restore to factory settings (or force power off) hold down the START button for 8 seconds.
+To restore to factory settings (or force power off) hold down the START/Power button for 8 seconds.
 
 ## Web folders for Firmware/Manuals downloads (and older releases)
 * Controllers: https://download.8bitdo.com/Firmware/Controller/
