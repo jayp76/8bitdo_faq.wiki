@@ -3,11 +3,11 @@
 * Select + DPAD Down = Home Button
 * Select + DPAD UP = ZL + ZR Buttons
 
-## Android Mode
+## Android Mode (D-Input Mode on some controllers like the SN30 Pro +)
 START + B
 
 ## Windows Mode
-*START + X
+* START + X
 * Select + DPAD Down = Home Button
 
 ## MacOS Mode
