@@ -12,6 +12,6 @@ The USB connection is not only for FW update. The 2.4Ghz 8bitdo dongles can't do
 * L1 + R1 + START/Options (PS3/PS4)
 * L + R + START/Options (other controllers)
 
-## Swithcing between two levels (?? don't understand this feature and what it does??)
+## Switching between two levels (?? don't understand this feature and what it does??)
 * L1 + R1 + Share/Select
 
