@@ -9,8 +9,8 @@ The USB connection is not only for FW update. The 2.4Ghz 8bitdo dongles can't do
 * Select + DOWN(3 secs) = PS classic
 
 ## Hotkeys for Home Button/In game Menu
-* L1 + R1 + START/Share (PS3/PS4)
-* L + R + START/Share (other controllers)
+* L1 + R1 + START/Options (PS3/PS4)
+* L + R + START/Options (other controllers)
 
 ## Swithcing between two levels (?? don't understand this feature and what it does??)
 * L1 + R1 + Share/Select
