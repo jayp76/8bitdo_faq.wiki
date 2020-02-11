@@ -11,13 +11,19 @@ Until today (Feb.2020), these are the cotrollers that are regarded as "Legacy" b
 * N30/F30 (latest legacy FW 3.00)
 * SN30/SF30 (latest legacy FW 3.00)
 
+* The Pro 2.00 relase and non Pro 3.00 release is only one file. Older releases have for each system an individual Firmware file for Retron 5, PS3 and Wii.
+
+## Controller Power ON
+* For N30/F30 and SN30/SF30 devices it is the START Button.
+* For Pro devices it is the POWER button. Further down i will only refer to START.
+
 ## Legacy Firmware Combo toggles
 ### For Retron 5:
 * START + L for pairing
 * L + R + A + B as the Home key
 
 ### For PS3:
-* START + ??? (to be added, X?, searching for original documentation)
+* START + Y (for the older legacy Firmware < 2.00 Pro and 3.00 non Pro)
 * Also you need the PS3 Pairing tool (transfer Console/PC BT MAC to 8bitdo controller, needed for pairing)
 
 ###  For Wii/WiiU: 
@@ -35,6 +41,12 @@ START
 ### Keyboard mode
 * START + B
 * START + B + R (for secondary controller)
+
+### iCade Mode (Apple Mac/iOS)
+* START + A
+
+### Touchscreen emu Mode (need for the Adroid App)
+* START + X
 
 ## Delete Bluetooth Pairing and re-pair
 Press and hold the SELECT button 2 to 3 seconds, LED will rapidly blink
