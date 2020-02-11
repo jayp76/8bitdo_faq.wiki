@@ -8,8 +8,11 @@ Holding L+R -> Connect to USB
 Use the individual installer for your corresponding controller, instead of the "Upgrade Tool" (it is buggy and sometime bricks controllers -> See Rescue Flash)
 
 ## Web folders for Firmware/Manaul downloads (and older releases)
-Controllers: https://download.8bitdo.com/Firmware/Controller/
-GBros Adapter: https://download.8bitdo.com/Firmware/Adapter/
-N30 Arcade Stick: https://download.8bitdo.com/Firmware/Joystick/
-Legacy N30/F30 pro: https://download.8bitdo.com/Firmware/Pro/
-Legacy N30/F30 pro (old): https://download.8bitdo.com/Firmware/Pro/Extend/
+* Controllers: https://download.8bitdo.com/Firmware/Controller/
+* GBros Adapter: https://download.8bitdo.com/Firmware/Adapter/
+* N30 Arcade Stick: https://download.8bitdo.com/Firmware/Joystick/
+* Legacy N30/F30 pro: https://download.8bitdo.com/Firmware/Pro/
+* Legacy N30/F30 pro (old): https://download.8bitdo.com/Firmware/Pro/Extend/
+* Retro Receiver: https://download.8bitdo.com/Firmware/Receiver/
+* Manuals: https://download.8bitdo.com/Manual/
+* Tools: https://download.8bitdo.com/Tools/
