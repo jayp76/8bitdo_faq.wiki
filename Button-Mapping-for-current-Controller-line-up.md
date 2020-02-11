@@ -17,7 +17,7 @@ START + A
 START + R
 
 ## Turbo functions (for controllers with STAR button)
-Hold the button you would like to set turb and the press the **STAR** button (not Start)
+Hold the button you would like to set turbo and then press the **STAR** button (not Start)
 
 ## DIY Mod kits
 * Select + DPAD UP = Dpad as DPad
