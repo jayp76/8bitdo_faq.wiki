@@ -11,7 +11,7 @@ Use the individual installer for your corresponding controller, instead of the "
 Press and hold the SELECT/Pair button 2 to 3 seconds, LED will rapidly blink
 
 ## **STAR** and **HOME** Buttons
-May not be usable 
+May not be usable on different consoles/systems. For e.g. the MiSTer project.
 
 ## Web folders for Firmware/Manuals downloads (and older releases)
 * Controllers: https://download.8bitdo.com/Firmware/Controller/
