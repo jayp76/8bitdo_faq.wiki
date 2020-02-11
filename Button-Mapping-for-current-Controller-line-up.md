@@ -3,7 +3,7 @@
 * Select + DPAD Down = Home Button (for controllers without STAR and HOME buttons)
 * Select + DPAD UP = ZL + ZR Buttons (for controllers without STAR and HOME buttons)
 
-## Android Mode (D-Input Mode on some controllers like the SN30 Pro +)
+## Android Mode/ D-Input Mode
 START + B
 
 ## Windows Mode
