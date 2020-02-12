@@ -1,8 +1,11 @@
 ## Firmware Update combo:
-L+R+START -> Connect to USB
+L + R + START -> Connect to USB
+
+### Except the Lite controller due to missing POWER button 
+L + R + HOME
 
 ## Rescue Flash (Alternative Flash Combo)
-Holding L+R -> Connect to USB
+Holding L + R -> Connect to USB
 
 ## Best practise:
 Use the individual installer for your corresponding controller, instead of the "Upgrade Tool" (at this point it is buggy and sometime bricks controllers -> See Rescue Flash)
