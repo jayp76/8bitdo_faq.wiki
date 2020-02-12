@@ -23,6 +23,6 @@ Hold the button you would like to set turbo and then press the **STAR** button (
 * Select + DPAD UP = Dpad as DPad
 * Select + DPAD LEFT = DPad acts as Left Joystick
 * Select + DPAD RIGHT= DPad acts as Right Joystick
-* Select + DPAD Down = Swaps A-B and X-X
+* Select + DPAD Down = Swaps A-B and X-Y
 
 * Attention: Above Button Mappings work only before connecting to Console/PC
