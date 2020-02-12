@@ -13,7 +13,7 @@ These bogus models seem not to pair with the 8bitdo USB dongles.
 [https://www.reddit.com/r/8bitdo/comments/dvx0pq/using_other_controllers_with_8bitdo_adapter/](https://www.reddit.com/r/8bitdo/comments/dvx0pq/using_other_controllers_with_8bitdo_adapter/)
 
 ## Mix and match different USB Adapters (8bitdo/Mayflash/Cronus,..) for wild controller combinations
-In this YT channel (My Mate Vince) he tested different USB BT adapters and sometimes mixes them to achieve and connect controllers and wheels that are not supported by 8bitdo directly on the Nintendo Switch. This could be adapted to other Consoles. For e.g. using 8bitdo controllers on PS4 usning Mayflash Magic S Adapter with the 8bitdo USB Adapter. This probably adds lag, but might work for one or the other Game. Here are the links to the videos:
+In this YT channel (My Mate Vince) he tested different USB BT adapters and sometimes mixes them to achieve and connect controllers and wheels that are not supported by 8bitdo directly on the Nintendo Switch. This could be adapted to other Consoles. For e.g. using 8bitdo controllers on PS4 using Mayflash Magic S Adapter with the 8bitdo USB Adapter. This probably adds lag, but might work for one or the other Game. Here are the links to the videos:
 * [Part 1](https://www.youtube.com/watch?v=cHTjEyTjt6o)
 * [Part 2](https://www.youtube.com/watch?v=jcILRPTcw28)
 * [Part 3](https://www.youtube.com/watch?v=yAR77mPzRTo)
