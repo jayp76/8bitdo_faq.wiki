@@ -18,7 +18,7 @@ Until today (Feb.2020), these are the cotrollers that are regarded as "Legacy" b
 ## Legacy Firmware Combo toggles
 ### For Retron 5:
 * START + L for pairing
-* L + R + A + B as the Home key
+* L + R + A + B as the HOME key
 
 ### For PS3:
 * START + Y (for the older legacy Firmware < 2.00 Pro and 3.00 non Pro)
