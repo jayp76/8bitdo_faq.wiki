@@ -19,6 +19,11 @@ May not be usable on different consoles/systems. For e.g. the MiSTer project.
 ## Force Power off / factory reset
 To restore to factory settings (or force power off) hold down the START/Power button for 8 seconds.
 
+## HOME button combos
+HOME button combos and controllers with HOME Button can trigger the HOME/In-game menu on different consoles
+like the Nintendo Switch, Playstation Classic Mini, Mega Drive/Genesis Classic Mini, NES Classic Mini and the Retron 5.
+Look for the possible button combos in the FAQ sections.
+
 ## Web folders for Firmware/Manuals downloads (and older releases)
 * Controllers: https://download.8bitdo.com/Firmware/Controller/
 * GBros Adapter: https://download.8bitdo.com/Firmware/Adapter/
