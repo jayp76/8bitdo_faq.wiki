@@ -33,4 +33,5 @@
 ## Zero and Zero 2
 * Zero (not upgradeble via FW)
 * Zero 2 (upgradable via FW)
+* The Zero has a shutter remote for Mobile Phone Selfie mode, the Zero2 seems to lack this feature
 
