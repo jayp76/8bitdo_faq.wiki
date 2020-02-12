@@ -26,3 +26,14 @@ Hold the button you would like to set turbo and then press the **STAR** button (
 * SELECT + DPAD Down = Swaps A-B and X-Y
 
 * Attention: Above Button Mappings work only before connecting to Console/PC
+
+
+## On Lite controllers
+LEFT + SELECT (3sec) = swap Dpad and left joystick
+
+## M30 
+**SELECT + DPAD_UP = DPAD**
+**SELECT + DPAD_LEFT= LEFT JOYSTICK**
+**SELECT + DPAD_RIGHT = RIGHT JOYSTICK**
+**SELECT + DPAD_DOWN = Swap A-B，X-Y (Only in Switch)**
+**Press and hold the above key combinations for 5 seconds,red LED will blink to indcate when successful.**
