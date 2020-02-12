@@ -1,6 +1,6 @@
 ## Nintendo Switch Mode (On Switch Console please turn on 'Pro Controller Wired Communication')
 * START + Y
-* SELECT + DPAD Down = Home Button (for controllers without STAR and HOME buttons)
+* SELECT + DPAD Down = HOME Button (for controllers without STAR and HOME buttons)
 * SELECT+ DPAD UP = ZL + ZR Buttons (for controllers without STAR and HOME buttons)
 
 ## Android Mode/ D-Input Mode
@@ -8,7 +8,7 @@ START + B
 
 ## Windows Mode
 * START + X
-* SELECT + DPAD Down = Home Button (for controllers without STAR and HOME buttons)
+* SELECT + DPAD Down = HOME Button (for controllers without STAR and HOME buttons)
 
 ## MacOS Mode
 START + A
