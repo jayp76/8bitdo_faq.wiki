@@ -9,7 +9,7 @@ The USB connection is not only for FW update. The 2.4Ghz 8bitdo dongles can't do
 * Select + DOWN(3 secs) = PS classic
 
 ## Hotkeys for USB Adapter (grey/red) used on PS Classic Mini
-* HOME Button = Reset PS Classic Mini
+* HOME Button = Reset PS Classic Mini (for e.g. with PS4 controller)
 * L1 + R1 + START/OPTIONS (PS3/PS4) = In game Menu
 * L + R + START/OPTIONS (other controllers) = In game Menu
 * SELECT + A + B + X + Y = Hide cursos in PS Classic Mini mode
