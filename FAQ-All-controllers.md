@@ -4,7 +4,7 @@ L + R + START -> Connect to USB
 ### Except the Lite controller due to missing POWER button 
 L + R + HOME
 
-## Rescue Flash (Alternative Flash Combo)
+## Rescue Flash (Alternative Flash Combo, for e.g. when controller does not Power up by START)
 Holding L + R -> Connect to USB
 
 ## Best practise:
