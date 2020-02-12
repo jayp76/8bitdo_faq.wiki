@@ -8,10 +8,23 @@ The USB connection is not only for FW update. The 2.4Ghz 8bitdo dongles can't do
 * Select + RIGHT(3 secs) = macOS
 * Select + DOWN(3 secs) = PS classic
 
-## Hotkeys for Home Button/In game Menu
-* L1 + R1 + START/Options (PS3/PS4)
-* L + R + START/Options (other controllers)
+## Hotkeys for USB Adapter (grey/red) used on PS Classic Mini
+* HOME Button = Reset PS Classic Mini
+* L1 + R1 + START/Options (PS3/PS4) = In game Menu
+* L + R + START/Options (other controllers) = In game Menu
+* SELECT+A+B+X+Y = Hide cursos in PS Classic Mini mode
+* SELECT+DPAD_DOWN = Home (for controllers without Home Button)
+* L1+R1+L2+R2 = function to calibrate joysticks for Xbox one bluetooth controller 
+  (NOTE: Don't touch the joysticks when calibrating)
 
 ## Switching between two levels of vibration
-* L1 + R1 + Share/Select
+* L2 + R2 + Share/Select
 
+## Hotkey for USB Adapter (grey/red) used on EGA Genesis Mini & Mega Drive Mini
+* DPAD_LEFT+DPAD_UP+SELECT = In game Menu or reset (? don't have one myself to test)
+
+## Retro Receiver for Nintendo NES Classic Mini
+* SELECT+DPAD_DOWN = Home 
+
+## Gbros Adapter
+L+R+A+B+START = Swap button mapping option between GameCube (Green LED indication) and Switch Pro (Red LED indication).
