@@ -17,3 +17,5 @@ Attention: I refer globally for button combos to START button as function, which
 
 [Oddities](https://github.com/jayp76/8bitdo_faq/wiki/Oddities)
 
+[More FAQ's by user "clach04"](https://github.com/jayp76/8bitdo_faq/wiki/More-FAQ's-by-user-%22clach04%22)
+
