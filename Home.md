@@ -9,7 +9,7 @@ Attention: I refer globally for button combos to START button as function, which
 
 [FAQ Legacy Controllers](https://github.com/jayp76/8bitdo_faq/wiki/FAQ-Legacy-Controllers)
 
-[FAQ Retro Receivers](https://github.com/jayp76/8bitdo_faq/wiki/Retro-Receivers)
+[FAQ Retro Receivers &USB-Adapters](https://github.com/jayp76/8bitdo_faq/wiki/Retro-Receivers-&-USB-Adapters)
 
 [Button Mapping for current Controller line up](https://github.com/jayp76/8bitdo_faq/wiki/Button-Mapping-for-current-Controller-line-up)
 
