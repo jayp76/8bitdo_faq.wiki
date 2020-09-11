@@ -15,6 +15,8 @@ Attention: I refer globally for button combos to START button as function, which
 
 [Controller Variants and differences](https://github.com/jayp76/8bitdo_faq/wiki/Similar-looking-controller-models-but-with-slight-differences.)
 
+[MiSTEr FPGA related info](https://github.com/jayp76/8bitdo_faq/wiki/MiSTer-FPGA-related-info)
+
 [Oddities](https://github.com/jayp76/8bitdo_faq/wiki/Oddities)
 
 [More FAQ's by user "clach04"](https://github.com/jayp76/8bitdo_faq/wiki/More-FAQ's-by-user-%22clach04%22)
