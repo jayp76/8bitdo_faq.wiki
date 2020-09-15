@@ -21,3 +21,4 @@ Attention: I refer globally for button combos to START button as function, which
 
 [More FAQ's by user "clach04"](https://github.com/jayp76/8bitdo_faq/wiki/More-FAQ's-by-user-%22clach04%22)
 
+[Charging while playing possible?](https://github.com/jayp76/8bitdo_faq/wiki/Charging-while-playing)
