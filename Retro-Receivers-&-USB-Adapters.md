@@ -7,6 +7,7 @@ The USB connection is not only for FW update. The 2.4Ghz 8bitdo dongles can't do
 * SELECT + LEFT (3 secs) = D-Input
 * SELECT + RIGHT(3 secs) = macOS
 * SELECT + DOWN(3 secs) = PS classic
+* DPAD_LEFT + DPAD_UP + SELECT = SEGA Genesis Mini & Mega Drive Mini
 
 ## Hotkeys for USB Adapter (grey/red) used on PS Classic Mini
 * HOME Button = Reset PS Classic Mini (for e.g. with PS4 controller)
@@ -22,8 +23,8 @@ The USB connection is not only for FW update. The 2.4Ghz 8bitdo dongles can't do
 ## Switching between two levels of vibration
 L2 + R2 + Share/Select
 
-## Hotkey for USB Adapter (grey/red) used on EGA Genesis Mini & Mega Drive Mini
-DPAD_LEFT+DPAD_UP+SELECT = In game Menu or reset like PS Classic Mini? (don't have one myself to test)
+## Hotkey for USB Adapter (grey/red) used on SEGA Genesis Mini & Mega Drive Mini
+DPAD_LEFT + DPAD_UP + SELECT = In game Menu or reset like PS Classic Mini? (don't have one myself to test)
 
 ## Retro Receiver for Nintendo NES Classic Mini
 SELECT + DPAD_DOWN = HOME 
