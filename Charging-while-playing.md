@@ -13,7 +13,7 @@ Initial assumption was that it would not work with the USB-C Cable that has data
 Conclusion: It works, when Joypad is already powered up and connected via Bluetooth, regardless which cable.
 
 # Test setup 2
-* M30 2.4Ghz
+* M30 2.4Ghz with it's own 2.4Ghz dongle
 * one Micro USB charging cable with data lines
 * MiSTer and PC(joy.cpl)
 * Powerbank/power plug
