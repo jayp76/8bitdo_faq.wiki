@@ -22,3 +22,5 @@ Feel free to add information or corrections. This is work in progress. I might a
 [More FAQ's by user "clach04"](https://github.com/jayp76/8bitdo_faq/wiki/More-FAQ's-by-user-%22clach04%22)
 
 [Charging while playing possible?](https://github.com/jayp76/8bitdo_faq/wiki/Charging-while-playing)
+
+[2.4Ghz Controller pairing with other dongles possible?] (https://github.com/jayp76/8bitdo_faq/wiki/2.4Ghz-Controller-pairing-qith-other-dongles-possible%3F)
