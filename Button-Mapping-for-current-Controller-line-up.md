@@ -38,9 +38,9 @@ LEFT + SELECT (3sec) = swap Dpad and left joystick
 * SELECT + DPAD_DOWN = Swap A-B，X-Y (Only in Switch)
 * Press and hold the above key combinations for 5 seconds,red LED will blink to indcate when successful.
 
-## PCE 2,4Ghz
-Run+⬆️ = XInput Mode
-Run+⬅️ = Switch Mode
+## PCE 2,4Ghz<br>
+Run+⬆️ = XInput Mode<br>
+Run+⬅️ = Switch Mode<br>
 Run+⬇️ = PCE Mini Mode
 Sel+⬆️ = DPad default
 Sel+⬅️ = DPad map to Left Analog
