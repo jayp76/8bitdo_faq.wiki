@@ -41,9 +41,9 @@ LEFT + SELECT (3sec) = swap Dpad and left joystick
 ## PCE 2,4Ghz<br>
 Run+⬆️ = XInput Mode<br>
 Run+⬅️ = Switch Mode<br>
-Run+⬇️ = PCE Mini Mode
-Sel+⬆️ = DPad default
-Sel+⬅️ = DPad map to Left Analog
-Sel+➡️ = DPad map to Right Analog
-Sel+⬇️ = Top Buttons  (turbo | 4-btn)
-Sel+2️⃣+1️⃣ = Toggle turbo 3 diff speeds
+Run+⬇️ = PCE Mini Mode<br>
+Sel+⬆️ = DPad default<br>
+Sel+⬅️ = DPad map to Left Analog<br>
+Sel+➡️ = DPad map to Right Analog<br>
+Sel+⬇️ = Top Buttons  (turbo | 4-btn)<br>
+Sel+2️⃣+1️⃣ = Toggle turbo 3 diff speeds<br>
