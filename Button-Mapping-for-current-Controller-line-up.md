@@ -37,3 +37,13 @@ LEFT + SELECT (3sec) = swap Dpad and left joystick
 * SELECT + DPAD_RIGHT = RIGHT JOYSTICK
 * SELECT + DPAD_DOWN = Swap A-B，X-Y (Only in Switch)
 * Press and hold the above key combinations for 5 seconds,red LED will blink to indcate when successful.
+
+## PCE 2,4Ghz
+Run+⬆️ = XInput Mode
+Run+⬅️ = Switch Mode
+Run+⬇️ = PCE Mini Mode
+Sel+⬆️ = DPad default
+Sel+⬅️ = DPad map to Left Analog
+Sel+➡️ = DPad map to Right Analog
+Sel+⬇️ = Top Buttons  (turbo | 4-btn)
+Sel+2️⃣+1️⃣ = Toggle turbo 3 diff speeds
