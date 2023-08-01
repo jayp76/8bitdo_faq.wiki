@@ -11,6 +11,8 @@ Feel free to add information or corrections. This is work in progress. I might a
 
 [FAQ Retro Receivers & USB-Adapters](https://github.com/jayp76/8bitdo_faq/wiki/Retro-Receivers-&-USB-Adapters)
 
+[Ulitmate Controller FAQ's](https://github.com/jayp76/8bitdo_faq/wiki/Ultimate-Controller-FAQ's)
+
 [Button Mapping for current Controller line up](https://github.com/jayp76/8bitdo_faq/wiki/Button-Mapping-for-current-Controller-line-up)
 
 [Controller Variants and differences](https://github.com/jayp76/8bitdo_faq/wiki/Similar-looking-controller-models-but-with-slight-differences.)
