@@ -11,5 +11,5 @@
 1. Please confirm the controller is in Bluetooth mode(mode switch on ) and have already paired with the Nintendo Switch wirelessly.
 2. Press the home button to turn on the controller, shake the controller to wake up the console in sleep mode.
 
-## Is the dock only suitable to charege the controller?
+## Is the dock only suitable to charge the controller?
 - No. Since it houses the 2.4Ghz Dongle via USB, the Dock also connects the dongle directly to the PC or Nintendo Switch.
