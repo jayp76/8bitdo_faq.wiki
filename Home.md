@@ -30,3 +30,5 @@ Feel free to add information or corrections. This is work in progress. I might a
 [Discontinued Android Apps/Touchscreen tools?](https://github.com/jayp76/8bitdo_faq/wiki/Discontinued-Android-Apps-Touchscreen-tools%3F)
 
 [Archive of old FW, installers, tools and manuals](https://github.com/jayp76/8bitdo_faq/wiki/Archive-of-FW,-installers,-tools,-manuals)
+
+[Linux support](https://github.com/jayp76/8bitdo_faq/wiki/Linux-support)
